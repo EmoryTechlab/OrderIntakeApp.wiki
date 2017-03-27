@@ -9,7 +9,7 @@ When the app is opened, you see the following view which is the main view. It se
 Click on the **Add Order** button to take you to the next view. In this view, you start with the left side of the window and input information appropriately.
 ![](https://github.com/EmoryTechlab/OrderIntakeApp/blob/master/Information_Input_View.png)
 
-The customer's, object's, and printer information are entered on the left side on the window. There are several verification actions implemented that ensures the purity of the inputted data. 
+The customer's, object's, and printer's information are entered on the left side on the window. There are several verification actions implemented that ensures the purity of the inputted data. 
 ![](https://github.com/EmoryTechlab/OrderIntakeApp/blob/master/Input_Information.png)
 
 Once done entering data, you press the add button and it propagates the necessary data into the table on the right side of the window. This window shows a snippet of the project, including all the files that have been requested to print under the current project. You have the ability to add as many files as you want by just filling out the left side of the window with the appropriate file and printer information. 
@@ -22,7 +22,7 @@ Once you click on package, the order and all its corresponding data is packaged 
 ![](https://github.com/EmoryTechlab/OrderIntakeApp/blob/master/Order_In_Queue.png)
 
 There is a Statistics view that shows various statistical data for the orders in the queue at any given point. You can access it by File -> Statistics:
-![](https://github.com/EmoryTechlab/OrderIntakeApp/blob/master/Order_In_Queue.png)
+![](https://github.com/EmoryTechlab/OrderIntakeApp/blob/master/Stats_input.png)
 
 There is a Settings View where one can change various settings associated with prints. You can access it by File -> Settings:
 ![](https://github.com/EmoryTechlab/OrderIntakeApp/blob/master/Settings_View.png)
