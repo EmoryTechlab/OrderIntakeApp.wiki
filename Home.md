@@ -1,7 +1,13 @@
 Welcome to the TechLab wiki!
+---
 
-This is the current working build. You start with the left side of the window and input information appropriately.
-![](https://github.com/EmoryTechlab/OrderIntakeApp/blob/master/Screen%20Shot%202016-03-22%20at%203.14.54%20PM.png)
+This is the current working build. 
+
+When the app is opened, you see the following view which is the main view. It serves as the queue of ordered prints: 
+![](https://github.com/EmoryTechlab/OrderIntakeApp/blob/master/Main_Queue_View.png)
+
+Click on the **Add Order** button to take you to the next view. In this view, you start with the left side of the window and input information appropriately.
+![](https://github.com/EmoryTechlab/OrderIntakeApp/blob/master/Information_Input_View.png)
 
 The customer's, object's, and printer information are entered on the left side on the window. There are several verification actions implemented that ensures the purity of the inputted data. 
 ![](https://github.com/EmoryTechlab/OrderIntakeApp/blob/master/Screen%20Shot%202016-03-22%20at%203.19.17%20PM.png)
